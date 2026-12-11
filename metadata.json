@@ -1,0 +1,6 @@
+{
+  "name": "Danica Electro-Frost Lawnchair 16 Preview",
+  "description": "Interactive visual preview of the Danica Electro-Frost & Crystal Glass Edition reskin for Lawnchair 16 on Vivo OriginOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
